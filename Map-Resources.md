@@ -1,5 +1,3 @@
-# Map Resources
-
 KML sources for Assembly Constitiuency > 
 [Click Here](http://psleci.nic.in/)
 
